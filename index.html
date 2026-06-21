@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PremiumGallery - Premium Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="gradient-bg"></div>
+
+    <!-- Floating Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">PremiumGallery</div>
+            <div class="nav-controls">
+                <input type="text" id="searchInput" class="search-bar" placeholder="Search images...">
+                <button class="nav-btn" id="viewToggle" title="Grid/List view">⊞</button>
+                <button class="nav-btn" id="shuffleBtn" title="Shuffle images">🔀</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Filter -->
+    <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+        <button class="filter-btn" data-filter="cars">Cars</button>
+        <button class="filter-btn" data-filter="space">Space</button>
+        <button class="filter-btn" data-filter="animals">Animals</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+    </div>
+
+    <!-- Gallery Container -->
+    <main class="gallery-container">
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="closeLightbox">&times;</button>
+            <div class="lightbox-image-container">
+                <img id="lightboxImage" src="" alt="">
+                <div class="image-loading">Loading...</div>
+            </div>
+            <div class="lightbox-info">
+                <h2 id="lightboxTitle"></h2>
+                <p id="lightboxCategory"></p>
+            </div>
+            <div class="lightbox-controls">
+                <button class="lightbox-btn" id="prevBtn">❮ Prev</button>
+                <span class="image-counter"><span id="currentIndex">1</span>/<span id="totalImages">0</span></span>
+                <button class="lightbox-btn" id="nextBtn">Next ❯</button>
+                <button class="lightbox-btn" id="favBtn">♡ Favorite</button>
+                <button class="lightbox-btn" id="downloadBtn">↓ Download</button>
+                <button class="lightbox-btn" id="fullscreenBtn">⛶ Fullscreen</button>
+                <button class="lightbox-btn" id="slideshowBtn">▶ Slideshow</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 PremiumGallery. All rights reserved.</p>
+    </footer>
+
+    <script src="gallery.js"></script>
+</body>
+</html>
